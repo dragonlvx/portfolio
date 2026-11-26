@@ -1,11 +1,97 @@
 {
-  "/": {"title":"Andrew da Silva | Film, Video & UX Design", "description":"Film and video production, AI-native product design, and practical AI consulting and training by Andrew da Silva, a creative technologist in Nelson, BC.", "image":"/images/Andrew-headshot.jpg"},
-  "/ux": {"title":"UX & Product Design | Andrew da Silva", "description":"Explore Andrew da Silva's work in AI product design, onboarding, design systems, branding, and interactive experiences.", "image":"/images/magick/Node-Graph-widescreen-banner.jpg"},
-  "/film": {"title":"Film, Video & AI Production | Andrew da Silva", "description":"Trailers, music videos, and narrative work by Andrew da Silva. Direction, editing, AI film production, workflow consulting, and team training.", "image":"/images/film/the-exchange-titlecard.jpg"},
-  "/about": {"title":"About Andrew da Silva | Creative Technologist", "description":"Meet Andrew da Silva, a creative technologist combining film and video, UX design, and AI production consulting. Based in Nelson, BC; collaborating remotely.", "image":"/images/Andrew-headshot.jpg"},
-  "/extras": {"title":"Creative Experiments & Design | Andrew da Silva", "description":"Explore Andrew da Silva's game design, illustration, branding, packaging, and interface experiments.", "image":"/images/Andrew-headshot.jpg"},
-  "/work/magick": {"title":"Magick ML: AI Product Design Case Study | Andrew da Silva", "description":"Designing a visual AI development platform as Magick ML's Co-Founder and Chief Design Officer, from onboarding and design systems to product strategy.", "image":"/images/magick/Node-Graph-widescreen-banner.jpg"},
-  "/work/project89": {"title":"Project 89: Narrative & AI Production | Andrew da Silva", "description":"Explore Project 89's story world, AI film production pipeline, visual content, and community tutorials by creative technologist Andrew da Silva.", "image":"/images/project89/89-banner-poster.jpg"},
-  "/work/rawmagic": {"title":"Raw Magic: Brand & Packaging Case Study | Andrew da Silva", "description":"Building Raw Magic Chocolate through branding, packaging, product design, and experiential storytelling, including a rebrand that doubled sales in six months.", "image":"/images/rawmagic/products-new.png"},
-  "/work/proxim8": {"title":"Shadow Heist: Game Development Case Study | Andrew da Silva", "description":"A playable platformer built in four weeks with human-AI collaboration. Explore Andrew da Silva's game design, programming, art, and production process.", "image":"/images/proxim8/header1.png"}
+  "/": {
+    "title": "Andrew da Silva | Film, Video & UX Design",
+    "description": "Film and video production, AI-native product design, and practical AI consulting and training by Andrew da Silva, a creative technologist in Nelson, BC.",
+    "image": "/images/Andrew-headshot.jpg"
+  },
+  "/ux": {
+    "title": "UX & Product Design | Andrew da Silva",
+    "description": "Explore Andrew da Silva's work in AI product design, onboarding, design systems, branding, and interactive experiences.",
+    "image": "/images/magick/Node-Graph-widescreen-banner.jpg"
+  },
+  "/film": {
+    "title": "Film, Video & AI Production | Andrew da Silva",
+    "description": "Trailers, narrative shorts and creative experiments by Andrew da Silva. Direction, editing, AI film production, workflow consulting and team training.",
+    "image": "/images/film/the-exchange-titlecard.jpg"
+  },
+  "/about": {
+    "title": "About Andrew da Silva | Creative Technologist",
+    "description": "Meet Andrew da Silva, a creative technologist combining film and video, UX design, and AI production consulting. Based in Nelson, BC; collaborating remotely.",
+    "image": "/images/Andrew-headshot.jpg"
+  },
+  "/extras": {
+    "title": "Creative Experiments & Design | Andrew da Silva",
+    "description": "Explore Andrew da Silva's game design, illustration, branding, packaging, and interface experiments.",
+    "image": "/images/Andrew-headshot.jpg"
+  },
+  "/work/magick": {
+    "title": "Magick ML: AI Product Design Case Study | Andrew da Silva",
+    "description": "Designing a visual AI development platform as Magick ML's Co-Founder and Chief Design Officer, from onboarding and design systems to product strategy.",
+    "image": "/images/magick/Node-Graph-widescreen-banner.jpg"
+  },
+  "/work/project89": {
+    "title": "Project 89: Narrative & AI Production | Andrew da Silva",
+    "description": "Explore Project 89's story world, AI film production pipeline, visual content, and community tutorials by creative technologist Andrew da Silva.",
+    "image": "/images/project89/89-banner-poster.jpg"
+  },
+  "/work/rawmagic": {
+    "title": "Raw Magic: Brand & Packaging Case Study | Andrew da Silva",
+    "description": "Building Raw Magic Chocolate through branding, packaging, product design, and experiential storytelling, including a rebrand that doubled sales in six months.",
+    "image": "/images/rawmagic/products-new.png"
+  },
+  "/work/proxim8": {
+    "title": "Shadow Heist: Game Development Case Study | Andrew da Silva",
+    "description": "A playable platformer built in four weeks with human-AI collaboration. Explore Andrew da Silva's game design, programming, art, and production process.",
+    "image": "/images/proxim8/header1.png"
+  },
+  "/film/the-exchange": {
+    "title": "The Exchange | Andrew da Silva",
+    "description": "Hired to consult on AI film production as well as generate assets and final shots. I built the generation workflow, taught it to the client, and produced 33 of the 43 final shots in the trailer.",
+    "image": "/images/film/the-exchange-titlecard.jpg"
+  },
+  "/film/coherence": {
+    "title": "COHERENCE | Andrew da Silva",
+    "description": "A trailer submitted to XPRIZE Future Visions. I handled the concept, art direction, generation, edit and sound, producing it end to end in three weeks.",
+    "image": "/images/film/coherence-titlecard.jpg"
+  },
+  "/film/the-family-killer": {
+    "title": "The Family Killer | Andrew da Silva",
+    "description": "A one-minute true-crime retelling, using painterly noir imagery, restrained motion and offscreen framing to build suspense.",
+    "image": "/images/film/shorts/the-family-killer-poster.webp"
+  },
+  "/film/puthulu-and-the-monster": {
+    "title": "Puthulu and the Monster | Andrew da Silva",
+    "description": "A small, tactile creature meets a much larger monster in a woodland character scene.",
+    "image": "/images/film/shorts/puthulu-and-the-monster-poster.webp"
+  },
+  "/film/ai-podcast-pilot": {
+    "title": "AI Podcast Pilot | Andrew da Silva",
+    "description": "A fictional video podcast for Project 89 about AI consciousness, humanity, and how we treat machines.",
+    "image": "/images/film/shorts/ai-podcast-pilot-poster.webp"
+  },
+  "/film/midnight-delight": {
+    "title": "Midnight Delight | Andrew da Silva",
+    "description": "A dark storybook encounter in a forest lit by cool shadows and warm lantern glow.",
+    "image": "/images/film/shorts/midnight-delight-poster.webp"
+  },
+  "/film/dance-of-dreams": {
+    "title": "Dance of Dreams | Andrew da Silva",
+    "description": "A Gothic fantasy sequence moving from candlelit character moments to a dreamlike dance.",
+    "image": "/images/film/shorts/dance-of-dreams-poster.webp"
+  },
+  "/film/monster-mouth": {
+    "title": "Monster Mouth | Andrew da Silva",
+    "description": "A surreal restaurant transformation built around an oversized burger and a concentrated visual reveal.",
+    "image": "/images/film/shorts/monster-mouth-poster.webp"
+  },
+  "/film/project89-trailer": {
+    "title": "Project 89 Trailer | Andrew da Silva",
+    "description": "A thriller trailer translating the opening of Project 89’s text adventure into film. I directed and produced it end to end, incorporating established lore, hidden references, and working activation codes that connect the trailer to the game.",
+    "image": "/images/film/project89-trailer-titlecard.jpg"
+  },
+  "/film/timeline-wars": {
+    "title": "Timeline Wars | Andrew da Silva",
+    "description": "A commercial promo for Timeline Wars, combining cinematic imagery, animation, and footage of the game’s prototype interface within one Project 89 visual identity.",
+    "image": "/images/project89/P89-TimelineWars-commercial-poster.jpg"
+  }
 }

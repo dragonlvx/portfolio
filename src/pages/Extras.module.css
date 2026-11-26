@@ -303,3 +303,37 @@
     font-size: 20px;
   }
 }
+
+/* Fit the visible mark to both dimensions of each responsive logo tile. */
+.logoTile {
+  container-type: size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  background: #f0efed;
+}
+.logoArtwork {
+  position: relative;
+  display: block;
+  width: min(calc(100cqw - 32px), calc((100cqh - 32px) * var(--logo-ratio)));
+  height: min(calc(100cqh - 32px), calc((100cqw - 32px) / var(--logo-ratio)));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.logoArtwork img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  height: auto;
+}
+.logoArtwork:hover { opacity: .92; }
+.logoArtwork:focus-visible { outline: 2px solid #396c6d; outline-offset: 4px; }
+
+/* Optically balance the broad Imaginal mark in short, wide tiles. */
+@container (min-aspect-ratio: 3/2) {
+  .wideLogoBalance { transform: scale(.76); }
+}

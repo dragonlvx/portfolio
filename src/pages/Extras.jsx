@@ -3,7 +3,96 @@ import { useState } from 'react';
 import styles from './Extras.module.css';
 import Lightbox from '../components/Lightbox';
 
+// Visible artwork bounds exclude transparent file margins.
+const logoArtworkBounds = {
+  "/images/extras/imaginal-media-symbol-green.png": {
+    "canvasWidth": 1536,
+    "left": 199,
+    "top": 253,
+    "width": 1138,
+    "height": 495,
+    "balanceInWideTile": true
+  },
+  "/images/extras/logo-8.png": {
+    "canvasWidth": 1221,
+    "left": 227,
+    "top": 69,
+    "width": 768,
+    "height": 1083
+  },
+  "/images/extras/logo-1.png": {
+    "canvasWidth": 1221,
+    "left": 147,
+    "top": 74,
+    "width": 929,
+    "height": 1073
+  },
+  "/images/extras/logo-2.png": {
+    "canvasWidth": 1221,
+    "left": 119,
+    "top": 70,
+    "width": 981,
+    "height": 1083
+  },
+  "/images/extras/logo-3.png": {
+    "canvasWidth": 1221,
+    "left": 67,
+    "top": 62,
+    "width": 1093,
+    "height": 1090
+  },
+  "/images/extras/logo-4.png": {
+    "canvasWidth": 1221,
+    "left": 140,
+    "top": 70,
+    "width": 941,
+    "height": 1081
+  },
+  "/images/extras/logo-5.png": {
+    "canvasWidth": 1221,
+    "left": 68,
+    "top": 164,
+    "width": 1083,
+    "height": 891
+  },
+  "/images/extras/logo-6.png": {
+    "canvasWidth": 1221,
+    "left": 74,
+    "top": 110,
+    "width": 1072,
+    "height": 1002
+  }
+};
+
 const projects = [
+  {
+    title: 'Illustrations',
+    category: 'Digital Art',
+    description: 'Personal illustration work spanning detailed fantasy landscapes, stylized iconography, and spiritual imagery — created across Procreate, Photoshop, Illustrator, and augmented with AI-assisted workflows.',
+    layout: 'banner',
+    images: [
+      { src: '/images/extras/fairy-forest.jpg', alt: 'Fairy forest landscape illustration' },
+      { src: '/images/extras/Musk-Deer-illustration.jpg', alt: 'Musk Deer illustration' },
+      { src: '/images/extras/k09.jpeg', alt: 'Stylized tarot iconography' },
+      { src: '/images/extras/chenrezei-bust.jpg', alt: 'Chenrezig spiritual illustration', lightboxSrc: '/images/extras/chenrezei-01.jpg' },
+    ],
+  },
+  {
+    title: 'Logo Design',
+    category: 'Brand Identity',
+    description: 'A curated collection of logo marks designed for clients and personal ventures — from AI startups and creative studios to community-driven brands and sustainability projects.',
+    layout: 'octet',
+    images: [
+      { src: '/images/extras/imaginal-media-symbol-green.png', alt: 'Imaginal Media logo', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-8.png', alt: 'Green Loom logo', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-1.png', alt: 'Logo design 1', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-2.png', alt: 'Logo design 2', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-3.png', alt: 'Logo design 3', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-4.png', alt: 'Logo design 4', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-5.png', alt: 'Logo design 5', contain: true, lightboxBg: true },
+      { src: '/images/extras/logo-6.png', alt: 'Logo design 6', contain: true, lightboxBg: true },
+    ],
+  },
   {
     title: 'Space Pirates Board Game',
     category: 'Game Design',
@@ -36,34 +125,6 @@ const projects = [
       { src: '/images/extras/Story-in-the-Stars-cover.png', alt: 'Story in the Stars comic cover' },
       { src: '/images/extras/Bloop-cover.jpg', alt: 'Bloop comic cover' },
       { src: '/images/extras/phoenix-comic-layout.jpg', alt: 'Phoenix comic page layout' },
-    ],
-  },
-  {
-    title: 'Logo Design',
-    category: 'Brand Identity',
-    description: 'A curated collection of logo marks designed for clients and personal ventures — from AI startups and creative studios to community-driven brands and sustainability projects.',
-    layout: 'octet',
-    images: [
-      { src: '/images/extras/logo-1.png', alt: 'Logo design 1', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-2.png', alt: 'Logo design 2', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-3.png', alt: 'Logo design 3', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-4.png', alt: 'Logo design 4', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-5.png', alt: 'Logo design 5', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-6.png', alt: 'Logo design 6', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-7.png', alt: 'Logo design 7', contain: true, lightboxBg: true },
-      { src: '/images/extras/logo-8.png', alt: 'Logo design 8', contain: true, lightboxBg: true },
-    ],
-  },
-  {
-    title: 'Illustrations',
-    category: 'Digital Art',
-    description: 'Personal illustration work spanning detailed fantasy landscapes, stylized iconography, and spiritual imagery — created across Procreate, Photoshop, Illustrator, and augmented with AI-assisted workflows.',
-    layout: 'banner',
-    images: [
-      { src: '/images/extras/fairy-forest.jpg', alt: 'Fairy forest landscape illustration' },
-      { src: '/images/extras/Musk-Deer-illustration.jpg', alt: 'Musk Deer illustration' },
-      { src: '/images/extras/k09.jpeg', alt: 'Stylized tarot iconography' },
-      { src: '/images/extras/chenrezei-bust.jpg', alt: 'Chenrezig spiritual illustration', lightboxSrc: '/images/extras/chenrezei-01.jpg' },
     ],
   },
   {
@@ -154,23 +215,23 @@ export default function Extras() {
     if (layout === 'octet') {
       return (
         <div className={styles.projectImageOctet}>
-          {images.map((img, i) => (
-            <div key={i} className={styles.projectImageOctetItem}>
-              <img
-                src={img.src}
-                alt={img.alt}
-                loading="lazy"
-                className={styles.projectImg}
-                style={img.contain ? { objectFit: 'contain', padding: '16px', background: '#f0efed' } : {}}
-                onClick={() => openLightbox(img.src, img.alt)}
-               role="button"
-               tabIndex={0}
-               onKeyDown={activateMediaOnKey}
-               onPointerDown={focusMediaTrigger}
-               aria-label={img.alt}
-              />
-            </div>
-          ))}
+          {images.map((img) => {
+            const bounds = logoArtworkBounds[img.src];
+            return (
+              <div key={img.src} className={`${styles.projectImageOctetItem} ${styles.logoTile}`}>
+                <button type="button" className={`${styles.logoArtwork} ${bounds.balanceInWideTile ? styles.wideLogoBalance : ''}`}
+                  style={{ '--logo-ratio': bounds.width / bounds.height }}
+                  onClick={() => openLightbox(img.lightboxSrc || img.src, img.alt)} aria-label={img.alt}>
+                  <img src={img.src} alt="" aria-hidden="true" loading="lazy"
+                    style={{
+                      width: `${bounds.canvasWidth / bounds.width * 100}%`,
+                      left: `${-bounds.left / bounds.width * 100}%`,
+                      top: `${-bounds.top / bounds.height * 100}%`,
+                    }} />
+                </button>
+              </div>
+            );
+          })}
         </div>
       );
     }

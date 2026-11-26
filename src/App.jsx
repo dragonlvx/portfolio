@@ -25,6 +25,7 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/extras" element={<Extras />} />
           <Route path="/film" element={<Film />} />
+          <Route path="/film/:projectId" element={<Film />} />
           <Route path="/work/magick" element={<MagickML />} />
           <Route path="/work/project89" element={<Project89 />} />
           <Route path="/work/rawmagic" element={<RawMagic />} />
