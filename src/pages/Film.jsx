@@ -179,10 +179,12 @@ export default function Film() {
 
   return (
     <div className={styles.main}>
-      <header className={styles.hero}>
+      <header>
         <FilmReel />
-        <p className={styles.heroIntro}>Filmmaking, editing and AI production.</p>
-        <p className={styles.capabilities}>Creative Technologist · AI Filmmaker · AI Production Consultant</p>
+        <div className={styles.heroCopy}>
+          <p className={styles.heroIntro}>Filmmaking, editing and AI production.</p>
+          <p className={styles.capabilities}>Creative Technologist · AI Filmmaker · AI Production Consultant</p>
+        </div>
       </header>
 
       <div className={styles.collections}>
